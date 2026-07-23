@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CyberShield | Think Before You Click</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="loader">
+<div class="spinner"></div>
+<h2>CyberShield</h2>
+</div>
+
+<header>
+
+<nav>
+
+<div class="logo">
+<i class="fa-solid fa-shield-halved"></i>
+CyberShield
+</div>
+
+<ul class="nav-links">
+
+<li><a href="#home">Home</a></li>
+<li><a href="#facts">Facts</a></li>
+<li><a href="#quiz">Quiz</a></li>
+<li><a href="#detector">Detector</a></li>
+<li><a href="#stats">Statistics</a></li>
+
+</ul>
+
+<div class="nav-buttons">
+
+<button id="themeBtn">
+<i class="fa-solid fa-moon"></i>
+</button>
+
+</div>
+
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<div class="hero-text">
+
+<h1>
+Don't Click
+Dangerous Links!
+</h1>
+
+<p>
+
+Thousands of students lose
+their accounts every year by
+clicking fake links.
+Learn how to stay safe online.
+
+</p>
+
+<button onclick="scrollQuiz()">
+
+Take Awareness Quiz
+
+</button>
+
+</div>
+
+<div class="hero-image">
+
+<i class="fa-solid fa-user-secret"></i>
+
+</div>
+
+</section>
+
+<section class="cards" id="facts">
+
+<div class="card">
+
+<i class="fa-solid fa-link"></i>
+
+<h2>Phishing</h2>
+
+<p>
+
+Fake websites try to steal
+passwords.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-envelope"></i>
+
+<h2>Email Scam</h2>
+
+<p>
+
+Never trust unknown emails.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-mobile-screen-button"></i>
+
+<h2>Fake Apps</h2>
+
+<p>
+
+Download only from official stores.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-lock"></i>
+
+<h2>Stay Secure</h2>
+
+<p>
+
+Enable Two Factor Authentication.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="detector" id="detector">
+
+<h1>
+
+Fake Link Detector
+
+</h1>
+
+<input
+type="text"
+id="linkInput"
+placeholder="Paste a website link">
+
+<button onclick="checkLink()">
+
+Check Link
+
+</button>
+
+<h2 id="result"></h2>
+
+</section>
+
+<section class="quiz" id="quiz">
+
+<h1>
+
+Cyber Quiz
+
+</h1>
